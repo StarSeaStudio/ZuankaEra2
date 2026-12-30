@@ -1,0 +1,16 @@
+{
+	"ID": "b3f0c1d27a5e4c6d9e8f1a2b4c5d6e7f",
+	"TypeName": "Game.RaceHudSkin",
+	"EngineBuild": 6912,
+	"Data": {
+		"TurnLeft": "c0fa97e14331c446f515b982892e7ff8",
+		"TurnRight": "b555a4fb44faffe7ab191b8d01f9b2ce",
+		"HandBrake": "847803c945d0286721f5d88d09ce28e9",
+		"Brake": "c48ce5f24b52b5c4ecf51dac8bdcc2d1",
+		"Throttle": "7ef808f24314495244e561ae4e9eced8",
+		"ButtonBase": "ef199bdf46c0bb732aef238784f1d205",
+		"Gear": "a6d8b00c404926c4fe32e18268e7f159",
+		"GearDown": "32f763fa4d9bdce3078f2a84b2e19d42",
+		"GearUp": "12190bff4edee2d0308d69ba03c1f8cb"
+	}
+}

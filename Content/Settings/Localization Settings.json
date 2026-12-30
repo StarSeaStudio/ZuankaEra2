@@ -1,0 +1,13 @@
+{
+	"ID": "637df29742f82fb9f2706da6d51d5ef9",
+	"TypeName": "FlaxEditor.Content.Settings.LocalizationSettings",
+	"EngineBuild": 6222,
+	"Data": {
+		"LocalizedStringTables": [
+			"e3d3afb1029e400c994b8488d7139498",
+			"1840f4c5f9bd43bab20512de6e598c40",
+			"f02944557db7405e934891834670e79d"
+		],
+		"DefaultFallbackLanguage": "en"
+	}
+}

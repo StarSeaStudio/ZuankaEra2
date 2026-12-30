@@ -1,0 +1,28 @@
+# Flax 自动生成 / 编译产物 (删掉会自动重新生成)
+Cache/
+Binaries/
+Logs/
+Output/
+Source/obj/
+Source/bin/
+Source/Game.Gen.*
+*.HotReload.*
+
+# IDE 工程文件 (Flax 用 "Generate Scripts Project Files" 重新生成)
+*.sln
+*.csproj
+*.DotSettings.user
+*.code-workspace
+.vscode/
+.vs/
+.idea/
+
+# 本地大模型：太大，用 LLM/setup.ps1 重新下载
+LLM/bin/
+LLM/*.gguf
+
+# Flax 生成的启动配置 (里面有本机路径)
+Source/Properties/launchSettings.json
+
+# 小说原文，不能公开上传
+Content/Plan/

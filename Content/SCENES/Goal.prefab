@@ -1,0 +1,23 @@
+{
+	"ID": "5c0bdbb3479f11f6e4839b8dd4915478",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6912,
+	"Data": [
+	{
+		"ID": "a6a9a7514847e494a7ade59469c2271d",
+		"TypeName": "FlaxEngine.EmptyActor",
+		"ParentID": "00000000000000000000000000000000",
+		"Name": "Goal"
+	},
+	{
+		"ID": "dd514ca14e9025a376cfadadc3b7fe71",
+		"TypeName": "Game.FinishLine",
+		"ParentID": "a6a9a7514847e494a7ade59469c2271d",
+		"V": {
+			"Radius": 5000.0,
+			"NextScene": "e04467ab4c91c4d4b5d74aaa5ca72756",
+			"MenuScene": "56cb95d9450e90f6957f8ea620ce80d1"
+		}
+	}
+]
+}

@@ -1,0 +1,103 @@
+[ 00:03:09.703 ]: [Warning] Unable to find scripting object with ID=c6f140514d66f75ea0b0199b41e00e05. Required type FlaxEngine.Actor
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.703 ]: [Warning] Invalid or missing asset (e88d61604fe9ccf4301be58a464038e6, FlaxEngine.Prefab).
+[ 00:03:09.703 ]: [Warning]      Referenced by asset 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab' (FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd)
+[ 00:03:09.704 ]: [Warning] Missing prefab root object. FlaxEngine.Prefab, 0d93955b4f9ee501df597baaeb5de7dd, C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0 0.prefab
+[ 00:03:09.704 ]: [Warning] Exception has been thrown during Window.OnUpdate. Failed to spawn a prefab for the preview.
+Stack strace:
+   at FlaxEditor.Viewport.Previews.PrefabPreview.set_Prefab(Prefab value) in C:\Flax\FlaxEngine\Source\Editor\Viewport\Previews\PrefabPreview.cs:line 53
+   at FlaxEditor.Windows.Assets.PrefabWindow.OnPrefabOpened() in C:\Flax\FlaxEngine\Source\Editor\Windows\Assets\PrefabWindow.cs:line 368
+   at FlaxEditor.Windows.Assets.PrefabWindow.Update(Single deltaTime) in C:\Flax\FlaxEngine\Source\Editor\Windows\Assets\PrefabWindow.cs:line 503
+   at FlaxEngine.GUI.ContainerControl.Update(Single deltaTime) in C:\Flax\FlaxEngine\Source\Engine\UI\GUI\ContainerControl.cs:line 769
+   at FlaxEngine.GUI.ContainerControl.Update(Single deltaTime) in C:\Flax\FlaxEngine\Source\Engine\UI\GUI\ContainerControl.cs:line 769
+   at FlaxEngine.GUI.RootControl.Update(Single deltaTime) in C:\Flax\FlaxEngine\Source\Engine\UI\GUI\RootControl.cs:line 131
+   at FlaxEngine.Interop.NativeInterop.Invoker.InvokerNoRet1`2.MarshalAndInvoke(Object delegateContext, ManagedHandle instancePtr, IntPtr paramPtr) in C:\Flax\FlaxEngine\Source\Engine\Engine\NativeInterop.Invoker.cs:line 334
+   at FlaxEngine.Interop.NativeInterop.InvokeMethod(ManagedHandle instanceHandle, ManagedHandle methodHandle, IntPtr paramPtr, IntPtr exceptionPtr) in C:\Flax\FlaxEngine\Source\Engine\Engine\NativeInterop.Unmanaged.cs:line 724
+[ 00:03:09.704 ]: [Error] Exception has been thrown during Window.OnUpdate.
+Failed to spawn a prefab for the preview.
+[ 00:03:34.993 ]: [Info] Saving assets cache to 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Cache/AssetsCache.dat', entries: 320
+[ 00:04:13.644 ]: [Info] [PlayMode] Start
+[ 00:04:13.661 ]: [Info] Changing editor state from EditingSceneState to PlayingState
+[ 00:04:13.661 ]: [Info] [PlayMode] Enter
+[ 00:04:13.661 ]: [Info] Apply game settings
+[ 00:04:13.661 ]: [Info] Using localization for zh-CN
+[ 00:04:13.661 ]: [Info] Collecting scene data
+[ 00:04:13.661 ]: [Info] Saving scene Scene to bytes
+[ 00:04:13.662 ]: [Info] Scene saved! Time 0ms
+[ 00:04:13.662 ]: [Info] Cleanup graph for scene 'Scene'
+[ 00:04:13.662 ]: [Info] Gathered 1 scene(s)!
+[ 00:04:13.662 ]: [Info] Loading plugin Game.PlayerSettingsPlugin
+[ 00:04:13.662 ]: [Info] Creating scenes
+[ 00:04:13.662 ]: [Info] Loading scene...
+[ 00:04:13.664 ]: [Info] Drive script enabled
+[ 00:04:13.664 ]: [Info] Created graph for scene 'Scene' in 0 ms
+[ 00:04:13.664 ]: [Info] Scene loaded in 2ms (0 frames)
+[ 00:04:14.924 ]: [Info] [PlayMode] Stop
+[ 00:04:14.941 ]: [Info] Changing editor state from PlayingState to EditingSceneState
+[ 00:04:14.941 ]: [Info] Restoring scene data
+[ 00:04:14.941 ]: [Info] Cleanup graph for scene 'Scene'
+[ 00:04:14.941 ]: [Info] Unloading plugin Game.PlayerSettingsPlugin
+[ 00:04:14.941 ]: [Info] Loading scene...
+[ 00:04:14.943 ]: [Info] Created graph for scene 'Scene' in 0 ms
+[ 00:04:14.943 ]: [Info] Scene loaded in 1ms (0 frames)
+[ 00:04:14.943 ]: [Info] Restored previous scenes
+[ 00:04:14.953 ]: [Info] [PlayMode] Exit
+[ 00:04:19.357 ]: [Info] [PlayMode] Start
+[ 00:04:19.529 ]: [Info] Changing editor state from EditingSceneState to PlayingState
+[ 00:04:19.529 ]: [Info] [PlayMode] Enter
+[ 00:04:19.530 ]: [Info] Apply game settings
+[ 00:04:19.530 ]: [Info] Using localization for zh-CN
+[ 00:04:19.530 ]: [Info] Collecting scene data
+[ 00:04:19.530 ]: [Info] Saving scene Scene to bytes
+[ 00:04:19.530 ]: [Info] Scene saved! Time 0ms
+[ 00:04:19.530 ]: [Info] Cleanup graph for scene 'Scene'
+[ 00:04:19.530 ]: [Info] Gathered 1 scene(s)!
+[ 00:04:19.530 ]: [Info] Loading plugin Game.PlayerSettingsPlugin
+[ 00:04:19.530 ]: [Info] Creating scenes
+[ 00:04:19.530 ]: [Info] Loading scene...
+[ 00:04:19.532 ]: [Info] Drive script enabled
+[ 00:04:19.533 ]: [Info] Created graph for scene 'Scene' in 0 ms
+[ 00:04:19.533 ]: [Info] Scene loaded in 2ms (0 frames)
+[ 00:04:27.412 ]: [Info] [PlayMode] Stop
+[ 00:04:27.429 ]: [Info] Changing editor state from PlayingState to EditingSceneState
+[ 00:04:27.430 ]: [Info] Restoring scene data
+[ 00:04:27.430 ]: [Info] Cleanup graph for scene 'Scene'
+[ 00:04:27.430 ]: [Info] Unloading plugin Game.PlayerSettingsPlugin
+[ 00:04:27.430 ]: [Info] Loading scene...
+[ 00:04:27.432 ]: [Info] Created graph for scene 'Scene' in 0 ms
+[ 00:04:27.432 ]: [Info] Scene loaded in 1ms (0 frames)
+[ 00:04:27.432 ]: [Info] Restored previous scenes
+[ 00:04:27.441 ]: [Info] [PlayMode] Exit
+[ 00:04:35.373 ]: [Info] Register asset e88d61604fe9ccf4301be58a464038e6:FlaxEngine.Prefab 'C:\Users/jania/Documents/Flax Projects/ZuankaEraWinter/Content/PREFAB/WheeledVehicle 0.prefab'

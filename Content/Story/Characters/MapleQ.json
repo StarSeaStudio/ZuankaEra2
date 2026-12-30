@@ -1,0 +1,17 @@
+{
+	"ID": "d56338ae1c264c7e87abb1309ca720a4",
+	"TypeName": "Game.CharacterSheet",
+	"EngineBuild": 6912,
+	"Data": {
+		"NameZh": "枫浅",
+		"Model": "MapleQ-Π√2",
+		"Summary": "速度型。极度高速，但不稳定。",
+		"Personality": "",
+		"SpeechStyle": "",
+		"Relationship": "",
+		"Background": "",
+		"Abilities": "完美驾驶：越久不撞车越强，层数越高越快、越稳。参数覆写：扫描别的赛车，交换对方的属性，或者把自己的和对方的互换。升华后还有：矢量几何 (撞到机娘时削弱对方、强化自己，能虚化躲开碰撞)、局部拓扑 (让周围所有赛车抓地力下降，包括自己)、幽灵漫游 (整场比赛所有基础属性翻倍，只能用一次)。",
+		"ExampleLines": [],
+		"Forbidden": ""
+	}
+}

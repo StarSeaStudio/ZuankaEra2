@@ -1,0 +1,48 @@
+{
+	"ID": "f67b7a66d32d46f7b3c81822c1eb1275",
+	"TypeName": "Game.CarList",
+	"EngineBuild": 6912,
+	"Data": {
+		"Cars": [
+			{
+				"Prefab": "d9aa7d1c4c89e9b640cfcf92c8cc2551",
+				"Name": {
+					"Id": "car.default",
+					"Value": null
+				},
+				"GirlName": "",
+				"Description": {
+					"Id": "car.default.desc",
+					"Value": null
+				}
+			},
+			{
+				"Prefab": "ffa5d27a4e793c9b3878a281103db399",
+				"Name": {
+					"Id": "car.mapleq",
+					"Value": null
+				},
+				"GirlName": {
+					"Id": "car.mapleq.girl",
+					"Value": null
+				},
+				"Description": {
+					"Id": "car.mapleq.desc",
+					"Value": null
+				}
+			},
+			{
+				"Prefab": "c7c7829b4fa51bd62f213e8e93cc2148",
+				"Name": {
+					"Id": "car.xc99",
+					"Value": null
+				},
+				"GirlName": "",
+				"Description": {
+					"Id": "car.xc99.desc",
+					"Value": null
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,519 @@
+{
+	"ID": "9d272168417c65bf1bf0b28530d90317",
+	"TypeName": "FlaxEngine.SceneAsset",
+	"EngineBuild": 6912,
+	"Data": [
+		{
+			"ID": "9d272168417c65bf1bf0b28530d90317",
+			"TypeName": "FlaxEngine.Scene",
+			"LightmapSettings": {
+				"IndirectLightingIntensity": 1.0,
+				"GlobalObjectsScale": 1.0,
+				"ChartsPadding": 3,
+				"AtlasSize": 1024,
+				"BounceCount": 1,
+				"CompressLightmaps": true,
+				"UseGeometryWithNoMaterials": true,
+				"Quality": 10
+			}
+		},
+		{
+			"ID": "70381bc944ed0805ea447c96501106b0",
+			"TypeName": "FlaxEngine.DirectionalLight",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Name": "Sun",
+			"Transform": {
+				"Translation": {
+					"X": 40.0,
+					"Y": 160.0,
+					"Z": 0.0
+				},
+				"Orientation": {
+					"X": 0.3826834559440613,
+					"Y": 0.0,
+					"Z": 0.0,
+					"W": 0.9238795042037964
+				}
+			}
+		},
+		{
+			"ID": "71e93e0844771c4c501d58bd1818db69",
+			"TypeName": "FlaxEngine.Sky",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Name": "Sky",
+			"Transform": {
+				"Translation": {
+					"X": 40.0,
+					"Y": 150.0,
+					"Z": 0.0
+				}
+			},
+			"Sun": "70381bc944ed0805ea447c96501106b0"
+		},
+		{
+			"ID": "1f3ae93c42b2d4b5a89214bad0c8096e",
+			"TypeName": "FlaxEngine.SkyLight",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Name": "SkyLight",
+			"Brightness": 2.5,
+			"CustomTexture": "c54410104ff39427bc11e5bc761d66b0"
+		},
+		{
+			"ID": "14b7bb57499c4b3363441699efff7a94",
+			"TypeName": "FlaxEngine.Terrain",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Name": "Terrain",
+			"LODCount": 6,
+			"ChunkSize": 127,
+			"Patches": [
+				{
+					"X": 0,
+					"Z": 0,
+					"Offset": -0.000015259021893143654,
+					"Height": 1981.7330322265625,
+					"Heightmap": "d6c7519942fca80b74edc88d148051a7",
+					"Splatmap0": "00000000000000000000000000000000",
+					"Splatmap1": "00000000000000000000000000000000",
+					"Heightfield": "46d064094daf1710f89f77a4fd5e07e9",
+					"Chunks": [
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1628.6240234375,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 843.65478515625,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1139.9224853515625,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1981.7330322265625,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						},
+						{
+							"Offset": -0.000015259021893143654,
+							"Height": 1.0,
+							"Material": "00000000000000000000000000000000"
+						}
+					]
+				}
+			]
+		},
+		{
+			"ID": "3024ebbe4e18ee3733d58f80a7d2c857",
+			"TypeName": "FlaxEngine.UICanvas",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Name": "UICanvas",
+			"Transform": {
+				"Orientation": {
+					"X": 1.0,
+					"Y": 4.371138828673793e-8,
+					"Z": 4.371138828673793e-8,
+					"W": 1.910685465164705e-15
+				}
+			},
+			"V": {}
+		},
+		{
+			"ID": "ef0f17ec4f2337f33c77268d0b0b4912",
+			"TypeName": "FlaxEngine.UIControl",
+			"ParentID": "3024ebbe4e18ee3733d58f80a7d2c857",
+			"Name": "Canvas Scalar",
+			"Transform": {
+				"Translation": {
+					"X": 0.0,
+					"Y": -0.5,
+					"Z": 0.0
+				}
+			},
+			"Control": "FlaxEngine.GUI.CanvasScaler",
+			"Data": {
+	"ResolutionCurve": {
+		"Keyframes": [
+			{
+				"Time": 0.0,
+				"Value": 0.0
+			},
+			{
+				"Time": 480.0,
+				"Value": 0.444
+			},
+			{
+				"Time": 720.0,
+				"Value": 0.666
+			},
+			{
+				"Time": 1080.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 8640.0,
+				"Value": 8.0
+			}
+		]
+	},
+	"DpiCurve": {
+		"Keyframes": [
+			{
+				"Time": 1.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 96.0,
+				"Value": 1.0
+			},
+			{
+				"Time": 200.0,
+				"Value": 2.0
+			},
+			{
+				"Time": 400.0,
+				"Value": 4.0
+			}
+		]
+	},
+	"Scaling": 0,
+	"ScaleFactor": 1.0,
+	"PhysicalUnit": 3,
+	"PhysicalUnitSize": 1.0,
+	"ResolutionMode": 0,
+	"ResolutionMin": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"ResolutionMax": {
+		"X": 7680.0,
+		"Y": 4320.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Offsets": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": -0.5,
+		"Bottom": 0.5
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+		},
+		{
+			"ID": "f6eed5a743af47b5c275559940719c65",
+			"TypeName": "FlaxEngine.UIControl",
+			"ParentID": "3024ebbe4e18ee3733d58f80a7d2c857",
+			"Name": "Label",
+			"Transform": {
+				"Translation": {
+					"X": 179.5,
+					"Y": 334.0,
+					"Z": 0.0
+				}
+			},
+			"Control": "FlaxEngine.GUI.Label",
+			"Data": {
+	"Text": "qazqazqaz",
+	"CaseOption": 0,
+	"Bold": true,
+	"Italic": true,
+	"TextColor": {
+		"R": 1.0,
+		"G": 0.0,
+		"B": 0.008719444,
+		"A": 1.0
+	},
+	"TextColorHighlighted": {
+		"R": 0.0,
+		"G": 0.5172062,
+		"B": 1.0,
+		"A": 1.0
+	},
+	"HorizontalAlignment": 1,
+	"VerticalAlignment": 1,
+	"Wrapping": 0,
+	"BaseLinesGapScale": 1.0,
+	"Font": {
+		"Font": "4508d98f4aa1f0bd59362b81d47e38f4",
+		"Size": 9.0
+	},
+	"Material": null,
+	"Margin": {
+		"Left": 0.0,
+		"Right": 0.0,
+		"Top": 0.0,
+		"Bottom": 0.0
+	},
+	"ClipText": false,
+	"AutoWidth": true,
+	"AutoHeight": true,
+	"AutoFitText": true,
+	"AutoFitTextRange": {
+		"X": 0.1,
+		"Y": 100.0
+	},
+	"ClipChildren": true,
+	"CullChildren": true,
+	"AnchorMin": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"AnchorMax": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Offsets": {
+		"Left": 179.5,
+		"Right": 63.0,
+		"Top": 334.0,
+		"Bottom": 14.0
+	},
+	"Scale": {
+		"X": 1.0,
+		"Y": 1.0
+	},
+	"Pivot": {
+		"X": 0.5,
+		"Y": 0.5
+	},
+	"Shear": {
+		"X": 0.0,
+		"Y": 0.0
+	},
+	"Rotation": 0.0,
+	"BackgroundColor": {
+		"R": 0.0,
+		"G": 0.0,
+		"B": 0.0,
+		"A": 0.0
+	},
+	"BackgroundBrush": null,
+	"Enabled": true,
+	"Visible": true,
+	"AutoFocus": false
+}
+		},
+		{
+			"ID": "cf3a3ebb44133f11822887b498511e46",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "adda4cb344aba385c6cb1e9e27b0b632",
+			"ParentID": "9d272168417c65bf1bf0b28530d90317",
+			"Transform": {
+				"Translation": {
+					"X": 2233.467529296875,
+					"Y": 835.9677734375,
+					"Z": 1588.5322265625
+				}
+			}
+		},
+		{
+			"ID": "910ce2714b5bf3678174ae9f158f32ad",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "df2bcae14cccc972517a299c0ad510ab",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46",
+			"V": {}
+		},
+		{
+			"ID": "e3b2a40f4a175186dcb6ce9b1096de88",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "cbe5e9a84a724fda0e8fda9acf8772bb",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "84c8f53643a351c2615eb08e2050ce78",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "f10ed9184fe32b7b7a403aa9a574a9d3",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "93e80e9943ba7868cec91d979719b433",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "8afd0f8b477cf691db4ce28510018b51",
+			"ParentID": "84c8f53643a351c2615eb08e2050ce78",
+			"Buffer": {
+				"Entries": [
+					{}
+				]
+			}
+		},
+		{
+			"ID": "424e11f04f18330c0d8c2c85dd37f98d",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "c8c09e3844ce6df8ee9c23894396244b",
+			"ParentID": "84c8f53643a351c2615eb08e2050ce78"
+		},
+		{
+			"ID": "3b218d754db7f6f98090c793132e5341",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "683085cf471a60a64a7102a6c42f7415",
+			"ParentID": "424e11f04f18330c0d8c2c85dd37f98d",
+			"V": {}
+		},
+		{
+			"ID": "8718708544dad281fd9f15aed45c9a28",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "0abfe9ef478eda10a1838a823e8320f6",
+			"ParentID": "424e11f04f18330c0d8c2c85dd37f98d"
+		},
+		{
+			"ID": "de52bb714ed8fb743c1983b455b231fd",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "08abedc34fa0396a904da18cacbb22ad",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "93e8b3b44b36eb3225499d85ff9385e5",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "49d72607468627d0ce23e7b5ce42aa2d",
+			"ParentID": "de52bb714ed8fb743c1983b455b231fd",
+			"Buffer": {
+				"Entries": [
+					{},
+					{}
+				]
+			}
+		},
+		{
+			"ID": "99e0a4d44d73c6790955e0befd3f5713",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "e6055ec947b8f79e5faef2997b379c01",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "77f8d0c7420ebfd59985378fb29bf9a5",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "5e6e438d413012288b54448bcb4d83f8",
+			"ParentID": "99e0a4d44d73c6790955e0befd3f5713",
+			"Buffer": {
+				"Entries": [
+					{},
+					{}
+				]
+			}
+		},
+		{
+			"ID": "eec04a2e47a6cd58ca6c2aabbc0fbea2",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "0a14b6d141bcc659c6eb92a324cf2ac3",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "8bc27a1f486ea4605923c3ab54b02a29",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "cbdd7f3849b03c3819896ca89e7a300a",
+			"ParentID": "eec04a2e47a6cd58ca6c2aabbc0fbea2",
+			"Buffer": {
+				"Entries": [
+					{},
+					{}
+				]
+			}
+		},
+		{
+			"ID": "926312d444f361bef3abffa8c584d3df",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "27178465429b01bbe66edb9af3427d15",
+			"ParentID": "cf3a3ebb44133f11822887b498511e46"
+		},
+		{
+			"ID": "e4d37af04abf8a1eea2b4ba62ccc4a5c",
+			"PrefabID": "7f53383147f45172a7e1af9e719f736a",
+			"PrefabObjectID": "30c1bc4a4019f025ccc9df908b484d60",
+			"ParentID": "926312d444f361bef3abffa8c584d3df",
+			"Buffer": {
+				"Entries": [
+					{},
+					{}
+				]
+			}
+		}
+	]
+}

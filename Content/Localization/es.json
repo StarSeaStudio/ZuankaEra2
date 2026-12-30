@@ -1,0 +1,298 @@
+{
+	"ID": "f02944557db7405e934891834670e79d",
+	"TypeName": "FlaxEngine.LocalizedStringTable",
+	"EngineBuild": 6912,
+	"Data": {
+		"Locale": "es",
+		"FallbackTable": "e3d3afb1029e400c994b8488d7139498",
+		"Entries": {
+			"settings.title": [
+				"Ajustes"
+			],
+			"settings.language": [
+				"Idioma"
+			],
+			"settings.volume": [
+				"Volumen"
+			],
+			"settings.fps": [
+				"FPS"
+			],
+			"settings.car_adjustment": [
+				"Ajustes del coche"
+			],
+			"settings.acgn_mode": [
+				"Desactivar carreras puras"
+			],
+			"settings.back": [
+				"Volver"
+			],
+			"settings.fps_unlimited": [
+				"Sin límite"
+			],
+			"main.start": [
+				"Empezar"
+			],
+			"car.choose": [
+				"Elige tu coche"
+			],
+			"car.label": [
+				"Coche"
+			],
+			"car.default": [
+				"Coche básico"
+			],
+			"car.default.desc": [
+				"Sin habilidades. Fácil de conducir, ideal para principiantes."
+			],
+			"car.mapleq": [
+				"Maple-Q"
+			],
+			"car.mapleq.girl": [
+				"Maple-Q"
+			],
+			"car.mapleq.desc": [
+				"Tiene habilidades. Más difícil de conducir."
+			],
+			"car.xc99": [
+				"XC-99"
+			],
+			"car.xc99.desc": [
+				"Gira un poco lento."
+			],
+			"main.demo": [
+				"Ir a la\nescena demo"
+			],
+			"main.upgrade": [
+				"Mejorar coche"
+			],
+			"adjust.coming_soon": [
+				"Próximamente:\nMás ajustes\nModificar el coche\nSensibilidad"
+			],
+			"adjust.turning_gears": [
+				"Activar marchas de dirección"
+			],
+			"adjust.torque": [
+				"Par motor: 67"
+			],
+			"adjust.loss": [
+				"Pérdida actual: 67%"
+			],
+			"adjust.car_mode": [
+				"Modo:"
+			],
+			"adjust.data_panel": [
+				"Abrir panel de datos"
+			],
+			"adjust.mode_normal": [
+				"Normal"
+			],
+			"adjust.mode_rally": [
+				"Rally"
+			],
+			"adjust.mode_speed": [
+				"Velocidad"
+			],
+			"race.left": [
+				"Izquierda"
+			],
+			"race.right": [
+				"Derecha"
+			],
+			"race.drift": [
+				"Derrapar"
+			],
+			"race.forward": [
+				"Adelante"
+			],
+			"race.back": [
+				"Atrás"
+			],
+			"race.brake": [
+				"Freno"
+			],
+			"race.speed": [
+				"Velocidad: 666 MPH"
+			],
+			"race.endurance": [
+				"Autonomía: 666 KM"
+			],
+			"race.emperor": [
+				"Espada del Emperador: 666 capas"
+			],
+			"race.switch_view": [
+				"Cambiar vista"
+			],
+			"race.gear": [
+				"Marcha de dirección: {0} ({1}%)"
+			],
+			"race.speedometer": [
+				"{0} km/h   {1}   {2} rpm"
+			],
+			"upgrade.title": [
+				"Mejorar coche:"
+			],
+			"upgrade.button": [
+				"Mejorar"
+			],
+			"upgrade.panel_title": [
+				"Mejoras"
+			],
+			"upgrade.potion": [
+				"Fibra de Sodio Ω"
+			],
+			"upgrade.money": [
+				"Dinero"
+			],
+			"upgrade.level": [
+				"Mejora"
+			],
+			"upgrade.train_btn": [
+				"Entrenar (estadística aleatoria +1)"
+			],
+			"upgrade.upgrade_btn": [
+				"Mejorar (cuesta 1 Fibra de Sodio Ω)"
+			],
+			"upgrade.reset_btn": [
+				"Reiniciar"
+			],
+			"upgrade.trained": [
+				"Entrenamiento completado: {0} +1"
+			],
+			"upgrade.no_car": [
+				"No se encontró ningún coche"
+			],
+			"upgrade.no_potion": [
+				"No hay suficiente Fibra de Sodio Ω"
+			],
+			"upgrade.unlocked": [
+				"Definitiva desbloqueada: {0}"
+			],
+			"upgrade.success": [
+				"Mejora completada"
+			],
+			"upgrade.max": [
+				"Nivel máximo (o este coche no tiene definitivas)"
+			],
+			"upgrade.reset_done": [
+				"Reiniciado"
+			],
+			"upgrade.training_driver": [
+				"Entrenamiento de piloto"
+			],
+			"upgrade.training_sync": [
+				"Entrenamiento de sincronía"
+			],
+			"upgrade.train_pick": [
+				"Elige qué entrenar:"
+			],
+			"upgrade.training_now": [
+				"Entrenando: {0}    faltan {1}"
+			],
+			"upgrade.train": [
+				"Entrenar"
+			],
+			"upgrade.cancel": [
+				"Cancelar"
+			],
+			"upgrade.train_started": [
+				"Entrenamiento iniciado: {0}"
+			],
+			"upgrade.train_cancelled": [
+				"Entrenamiento cancelado"
+			],
+			"upgrade.trained_points": [
+				"Entrenamiento completado: {0} +{1}"
+			],
+			"upgrade.reset_confirm": [
+				"Pulsa otra vez para borrar el entrenamiento de este coche"
+			],
+			"stat.drift": [
+				"Derrape"
+			],
+			"stat.acceleration": [
+				"Aceleración"
+			],
+			"stat.cornering": [
+				"Curvas"
+			],
+			"stat.charge": [
+				"Carga"
+			],
+			"stat.stability": [
+				"Estabilidad"
+			],
+			"stat.resistance": [
+				"Resistencia a choques"
+			],
+			"stat.endurance": [
+				"Autonomía"
+			],
+			"ultimate.vector_geometry": [
+				"Geometría Vectorial"
+			],
+			"ultimate.local_topology": [
+				"Topología Local"
+			],
+			"ultimate.ghost_roam": [
+				"Paseo Fantasma"
+			],
+			"story.ask_name": "¿Cómo te llamas?",
+			"story.name_limit": "Hasta {0} caracteres",
+			"story.name_ok": "Aceptar",
+			"story.default_name": "Piloto",
+			"story.skip": "Saltar",
+			"story.back": "Atrás",
+			"stage.title": "Monte Lorentz: SS{0}",
+			"stage.1.name": "Cañón Espinazo del Dragón",
+			"stage.1.quote": "La nieve extiende el cañón como una página en blanco.\nLa primera línea la escriben los neumáticos.",
+			"stage.2.name": "Cañón de la Escarcha",
+			"stage.2.quote": "El viento recuerda a todos los que pasaron por aquí.\nNunca dice quién no volvió.",
+			"result.row": "{0}.  {1}, {2}",
+			"result.racing": "En carrera...",
+			"result.total": "Total: {0}",
+			"result.reward": "Recompensa: ¥{0}",
+			"result.omega": "Fibra de sodio-Omega  {0}",
+			"result.menu": "Menú",
+			"result.next": "Continuar",
+			"result.retry": "Reiniciar",
+			"garage.title": "Garaje",
+			"garage.race": "Empezar carrera",
+			"garage.ultimates": "Habilidades definitivas",
+			"garage.no_ultimates": "Este coche no tiene habilidades definitivas",
+			"garage.reset": "Reiniciar entrenamiento",
+			"race.result.best": "Mejor: {0}",
+			"race.result.newbest": "¡Nuevo récord!",
+			"rival.1.driver": "Zhang Chali",
+			"rival.1.car": "Torrent",
+			"rival.2.driver": "Wu Haoming",
+			"rival.2.car": "Eclipse",
+			"rival.3.driver": "Nan Cheng",
+			"rival.3.car": "Phantom",
+			"rival.4.driver": "Erich",
+			"rival.4.car": "Magnet",
+			"rival.5.driver": "Master",
+			"rival.5.car": "Elizabeth",
+			"rival.6.driver": "Johnson",
+			"rival.6.car": "Red Fort",
+			"hud.restart": "Reiniciar",
+			"hud.exit": "Salir",
+			"hud.time": "Tiempo {0}",
+			"hud.position": "Posición {0} / {1}",
+			"hud.energy": "Energía",
+			"hud.used": "Usado",
+			"hud.cancel": "Cancelar",
+			"hud.overwrite": "Sobrescribir parámetros",
+			"hud.mode_target": "Modo: cambiar dos suyas",
+			"hud.mode_self": "Modo: cambiar con las mías",
+			"hud.next_target": "Otro objetivo",
+			"hud.pick_first": "elige una de sus estadísticas",
+			"hud.pick_second": "elige otra de sus estadísticas",
+			"hud.pick_mine": "elige una de las tuyas",
+			"hud.notice_immune": "El objetivo es inmune",
+			"hud.notice_energy": "Energía insuficiente",
+			"hud.notice_range": "Ningún coche cerca",
+			"hud.notice_silenced": "Silenciado"
+		}
+	}
+}

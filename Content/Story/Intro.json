@@ -1,0 +1,54 @@
+{
+	"ID": "0d33b36d128c4cb8adf3438c8544db1e",
+	"TypeName": "Game.StoryScene",
+	"EngineBuild": 6912,
+	"Data": {
+		"Slides": [
+			{
+				"Image": null,
+				"SpeakerZh": "",
+				"SpeakerEn": "",
+				"SpeakerEs": "",
+				"TextZh": "qaz",
+				"TextEn": "qaz",
+				"TextEs": ""
+			},
+			{
+				"Image": null,
+				"SpeakerZh": "",
+				"SpeakerEn": "",
+				"SpeakerEs": "",
+				"TextZh": "qaz",
+				"TextEn": "qaz",
+				"TextEs": ""
+			},
+			{
+				"Image": null,
+				"SpeakerZh": "{name}",
+				"SpeakerEn": "{name}",
+				"SpeakerEs": "",
+				"TextZh": "qaz",
+				"TextEn": "qaz",
+				"TextEs": ""
+			},
+			{
+				"Image": null,
+				"SpeakerZh": "",
+				"SpeakerEn": "",
+				"SpeakerEs": "",
+				"TextZh": "qaz",
+				"TextEn": "qaz",
+				"TextEs": ""
+			},
+			{
+				"Image": null,
+				"SpeakerZh": "",
+				"SpeakerEn": "",
+				"SpeakerEs": "",
+				"TextZh": "qaz",
+				"TextEn": "qaz",
+				"TextEs": ""
+			}
+		]
+	}
+}

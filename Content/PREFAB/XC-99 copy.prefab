@@ -1,0 +1,416 @@
+{
+	"ID": "7f53383147f45172a7e1af9e719f736a",
+	"TypeName": "FlaxEngine.Prefab",
+	"EngineBuild": 6912,
+	"Data": [
+	{
+		"ID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"TypeName": "FlaxEngine.WheeledVehicle",
+		"Name": "XC-99 copy",
+		"StaticFlags": 0,
+		"OverrideMass": true,
+		"Mass": 1000.0,
+		"LinearDamping": 0.20000000298023224,
+		"AngularDamping": 5.0,
+		"UpdateMassWhenScaleChanges": true,
+		"Wheels": [
+			{
+				"Mass": 20.0,
+				"Radius": 15.0,
+				"Width": 10.0,
+				"MaxSteerAngle": 30.0,
+				"DampingRate": 0.25,
+				"MaxBrakeTorque": 1000.0,
+				"MaxHandBrakeTorque": 1999.9000244140625,
+				"Collider": "0a14b6d141bcc659c6eb92a324cf2ac3",
+				"SprungMassMultiplier": 1.0,
+				"SuspensionDampingRate": 1.0,
+				"SuspensionMaxRaise": 10.0,
+				"SuspensionMaxDrop": 10.0,
+				"SuspensionForceOffset": 0.0,
+				"TireLateralStiffness": 17.0,
+				"TireLateralMax": 2.0,
+				"TireLongitudinalStiffness": 1000.0,
+				"TireFrictionScale": 1.0
+			},
+			{
+				"Mass": 20.0,
+				"Radius": 15.0,
+				"Width": 10.0,
+				"MaxSteerAngle": 30.0,
+				"DampingRate": 0.25,
+				"MaxBrakeTorque": 1000.0,
+				"MaxHandBrakeTorque": 1999.9000244140625,
+				"Collider": "08abedc34fa0396a904da18cacbb22ad",
+				"SprungMassMultiplier": 1.0,
+				"SuspensionDampingRate": 1.0,
+				"SuspensionMaxRaise": 10.0,
+				"SuspensionMaxDrop": 10.0,
+				"SuspensionForceOffset": 0.0,
+				"TireLateralStiffness": 17.0,
+				"TireLateralMax": 2.0,
+				"TireLongitudinalStiffness": 1000.0,
+				"TireFrictionScale": 1.0
+			},
+			{
+				"Mass": 20.0,
+				"Radius": 15.0,
+				"Width": 10.0,
+				"MaxSteerAngle": 0.0,
+				"DampingRate": 0.25,
+				"MaxBrakeTorque": 1000.0,
+				"MaxHandBrakeTorque": 2000.0,
+				"Collider": "27178465429b01bbe66edb9af3427d15",
+				"SprungMassMultiplier": 1.0,
+				"SuspensionDampingRate": 1.0,
+				"SuspensionMaxRaise": 10.0,
+				"SuspensionMaxDrop": 10.0,
+				"SuspensionForceOffset": 0.0,
+				"TireLateralStiffness": 17.0,
+				"TireLateralMax": 2.0,
+				"TireLongitudinalStiffness": 1000.0,
+				"TireFrictionScale": 1.0
+			},
+			{
+				"Mass": 20.0,
+				"Radius": 15.0,
+				"Width": 10.0,
+				"MaxSteerAngle": 0.0,
+				"DampingRate": 0.25,
+				"MaxBrakeTorque": 1000.0,
+				"MaxHandBrakeTorque": 2000.0,
+				"Collider": "e6055ec947b8f79e5faef2997b379c01",
+				"SprungMassMultiplier": 1.0,
+				"SuspensionDampingRate": 1.0,
+				"SuspensionMaxRaise": 10.0,
+				"SuspensionMaxDrop": 10.0,
+				"SuspensionForceOffset": 0.0,
+				"TireLateralStiffness": 17.0,
+				"TireLateralMax": 2.0,
+				"TireLongitudinalStiffness": 1000.0,
+				"TireFrictionScale": 1.0
+			}
+		],
+		"DriveControl": {
+			"RiseRateAcceleration": 10.0,
+			"FallRateAcceleration": 20.0,
+			"RiseRateBrake": 12.0,
+			"RiseRateHandBrake": 11.899999618530273,
+			"FallRateHandBrake": 11.899999618530273,
+			"RiseRateSteer": 2.4000000953674316,
+			"FallRateSteer": 4.900000095367432
+		},
+		"UseAnalogSteering": true,
+		"Engine": {
+			"MOI": 0.10000000149011612,
+			"MaxTorque": 750.0
+		},
+		"Gearbox": {
+			"ClutchStrength": 15.0
+		}
+	},
+	{
+		"ID": "df2bcae14cccc972517a299c0ad510ab",
+		"TypeName": "Game.DriveUI",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"V": {
+	"Drive": "cbe5e9a84a724fda0e8fda9acf8772bb"
+}
+	},
+	{
+		"ID": "cbe5e9a84a724fda0e8fda9acf8772bb",
+		"TypeName": "Game.Drive",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"UsePanelPoints": true,
+		"SpeedPoints": 103.0,
+		"CollectGasPoints": 80.0,
+		"StabilityPoints": 90.0,
+		"ResistancePoints": 85.0,
+		"EndurancePoints": 80.0
+	},
+	{
+		"ID": "f10ed9184fe32b7b7a403aa9a574a9d3",
+		"TypeName": "FlaxEngine.MeshCollider",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"Name": "MeshCollider",
+		"Transform": {
+			"Orientation": {
+				"X": 0.0,
+				"Y": 0.7071068286895752,
+				"Z": 0.0,
+				"W": 0.7071067094802856
+			}
+		},
+		"StaticFlags": 0,
+		"Tags": [
+			"Bullet",
+			"Player"
+		],
+		"CollisionData": "0853dd4a4cb67e744f4d84912621df90"
+	},
+	{
+		"ID": "8afd0f8b477cf691db4ce28510018b51",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "f10ed9184fe32b7b7a403aa9a574a9d3",
+		"Name": "xc99_winter_2",
+		"StaticFlags": 0,
+		"Model": "c7897ca840a0c9932b6dbab9ca9fe44d",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "c8c09e3844ce6df8ee9c23894396244b",
+		"TypeName": "FlaxEngine.Camera",
+		"ParentID": "f10ed9184fe32b7b7a403aa9a574a9d3",
+		"Name": "Camera",
+		"Transform": {
+			"Translation": {
+				"X": 209.29685974121094,
+				"Y": 36.57550048828125,
+				"Z": 0.00002495013177394867
+			},
+			"Orientation": {
+				"X": 0.0,
+				"Y": -0.7071068286895752,
+				"Z": 0.0,
+				"W": 0.7071068286895752
+			},
+			"Scale": {
+				"X": 0.5,
+				"Y": 0.5,
+				"Z": 0.5
+			}
+		},
+		"StaticFlags": 0
+	},
+	{
+		"ID": "683085cf471a60a64a7102a6c42f7415",
+		"TypeName": "FreeCamera",
+		"ParentID": "c8c09e3844ce6df8ee9c23894396244b",
+		"V": {
+	"MoveSpeed": 40.0,
+	"CameraSmoothing": 0.0
+},
+		"Enabled": false
+	},
+	{
+		"ID": "0abfe9ef478eda10a1838a823e8320f6",
+		"TypeName": "FlaxEngine.AudioListener",
+		"ParentID": "c8c09e3844ce6df8ee9c23894396244b",
+		"Name": "Audio Listener",
+		"StaticFlags": 0
+	},
+	{
+		"ID": "08abedc34fa0396a904da18cacbb22ad",
+		"TypeName": "FlaxEngine.MeshCollider",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"Name": "Wheel_FR",
+		"Transform": {
+			"Translation": {
+				"X": 35.02000045776367,
+				"Y": -15.9399995803833,
+				"Z": 55.790000915527344
+			},
+			"Orientation": {
+				"X": 0.0,
+				"Y": 1.0,
+				"Z": 0.0,
+				"W": 0.0
+			},
+			"Scale": {
+				"X": 3.8999900817871094,
+				"Y": 3.8999998569488525,
+				"Z": 3.8999998569488525
+			}
+		},
+		"StaticFlags": 0,
+		"CollisionData": "426fb6ed4490ee052d5c0b875ee3ce89"
+	},
+	{
+		"ID": "49d72607468627d0ce23e7b5ce42aa2d",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "08abedc34fa0396a904da18cacbb22ad",
+		"Name": "Wheel",
+		"StaticFlags": 0,
+		"Model": "b98d539348d262085eea88b0727667e0",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				},
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "e6055ec947b8f79e5faef2997b379c01",
+		"TypeName": "FlaxEngine.MeshCollider",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"Name": "Wheel_RR",
+		"Transform": {
+			"Translation": {
+				"X": 36.0,
+				"Y": -14.130000114440918,
+				"Z": -57.130001068115234
+			},
+			"Orientation": {
+				"X": 0.0,
+				"Y": 1.0,
+				"Z": 0.0,
+				"W": 0.0
+			},
+			"Scale": {
+				"X": 3.8999998569488525,
+				"Y": 3.8999998569488525,
+				"Z": 3.8999998569488525
+			}
+		},
+		"StaticFlags": 0,
+		"CollisionData": "426fb6ed4490ee052d5c0b875ee3ce89"
+	},
+	{
+		"ID": "5e6e438d413012288b54448bcb4d83f8",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "e6055ec947b8f79e5faef2997b379c01",
+		"Name": "Wheel",
+		"StaticFlags": 0,
+		"Model": "b98d539348d262085eea88b0727667e0",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				},
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "0a14b6d141bcc659c6eb92a324cf2ac3",
+		"TypeName": "FlaxEngine.MeshCollider",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"Name": "Wheel_FL",
+		"Transform": {
+			"Translation": {
+				"X": -35.02000045776367,
+				"Y": -15.9399995803833,
+				"Z": 55.810001373291016
+			},
+			"Orientation": {
+				"X": 0.0,
+				"Y": 1.0,
+				"Z": 0.0,
+				"W": 0.0
+			},
+			"Scale": {
+				"X": 3.8999998569488525,
+				"Y": 3.8999998569488525,
+				"Z": 3.8999998569488525
+			}
+		},
+		"StaticFlags": 0,
+		"Tags": [
+			"Bullet",
+			"Player"
+		],
+		"CollisionData": "426fb6ed4490ee052d5c0b875ee3ce89"
+	},
+	{
+		"ID": "cbdd7f3849b03c3819896ca89e7a300a",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "0a14b6d141bcc659c6eb92a324cf2ac3",
+		"Name": "Wheel",
+		"StaticFlags": 0,
+		"Model": "b98d539348d262085eea88b0727667e0",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				},
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	},
+	{
+		"ID": "27178465429b01bbe66edb9af3427d15",
+		"TypeName": "FlaxEngine.MeshCollider",
+		"ParentID": "adda4cb344aba385c6cb1e9e27b0b632",
+		"Name": "Wheel_RL",
+		"Transform": {
+			"Translation": {
+				"X": -36.0,
+				"Y": -14.130000114440918,
+				"Z": -57.11000061035156
+			},
+			"Orientation": {
+				"X": 0.0,
+				"Y": 1.0,
+				"Z": 0.0,
+				"W": 0.0
+			},
+			"Scale": {
+				"X": 3.8999998569488525,
+				"Y": 3.8999998569488525,
+				"Z": 3.8999998569488525
+			}
+		},
+		"StaticFlags": 0,
+		"CollisionData": "426fb6ed4490ee052d5c0b875ee3ce89"
+	},
+	{
+		"ID": "30c1bc4a4019f025ccc9df908b484d60",
+		"TypeName": "FlaxEngine.StaticModel",
+		"ParentID": "27178465429b01bbe66edb9af3427d15",
+		"Name": "Wheel",
+		"StaticFlags": 0,
+		"Model": "b98d539348d262085eea88b0727667e0",
+		"Buffer": {
+			"Entries": [
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				},
+				{
+					"Material": "00000000000000000000000000000000",
+					"ShadowsMode": 3,
+					"Visible": true,
+					"ReceiveDecals": true
+				}
+			]
+		}
+	}
+]
+}

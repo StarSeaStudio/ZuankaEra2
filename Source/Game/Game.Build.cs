@@ -1,0 +1,32 @@
+using Flax.Build;
+using Flax.Build.NativeCpp;
+
+public class Game : GameModule
+{
+    /// <inheritdoc />
+    public override void Init()
+    {
+        base.Init();
+
+        // C#-only scripting
+        BuildNativeCode = true;
+    }
+
+    /// <inheritdoc />
+    public override void Setup(BuildOptions options)
+    {
+        base.Setup(options);
+
+        options.ScriptingAPI.IgnoreMissingDocumentationWarnings = true;
+
+        // 剧情生成 (Story/Llm) 用 JSON 和本地模型说话
+        options.ScriptingAPI.SystemReferences.Add("System.Text.Json");
+        options.ScriptingAPI.SystemReferences.Add("System.Diagnostics.Process");
+        options.ScriptingAPI.SystemReferences.Add("System.Text.RegularExpressions");
+
+        // Here you can modify the build options for your game module
+        // To reference another module use: options.PublicDependencies.Add("Audio");
+        // To add C++ define use: options.PublicDefinitions.Add("COMPILE_WITH_FLAX");
+        // To learn more see scripting documentation.
+    }
+}
